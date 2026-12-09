@@ -7,7 +7,6 @@
 ---
 ### 👨‍💻 About Me
 
-
 I am **MartinYeung5**, a senior computer engineer specializing in cryptography and Web3 + AI research, with extensive experience in smart contract (blockchain/Web3) research and development.
 
 I am currently focusing on **Zero-Knowledge Proofs (ZKP)**, particularly the study and implementation of the **Plonk protocol**. I believe zero-knowledge proof technology will become the core of scalability and privacy protection for the next generation of blockchains.
