@@ -5,7 +5,6 @@
   <h2>👋 PQC(post quantum cryptography) Enthusiast & Web3 AI Developer </h2>
 </div>
 
-
 ---
 ### 👨‍💻 About Me
 
